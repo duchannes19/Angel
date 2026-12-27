@@ -21,15 +21,20 @@
     "react-toastify": "^10.0.5"
   },
   "devDependencies": {
-    "@crxjs/vite-plugin": "^2.0.0-beta.23",
+    "@crxjs/vite-plugin": "^2.7.1",
     "@types/react": "^18.2.66",
     "@types/react-dom": "^18.2.22",
-    "@vitejs/plugin-react": "^4.2.1",
+    "@vitejs/plugin-react": "^4.7.0",
     "eslint": "^8.57.0",
     "eslint-plugin-react": "^7.34.1",
     "eslint-plugin-react-hooks": "^4.6.0",
     "eslint-plugin-react-refresh": "^0.4.6",
-    "vite": "^5.2.0",
-    "vite-plugin-static-copy": "^1.0.5"
+    "vite": "^6.4.6",
+    "vite-plugin-static-copy": "^3.4.0"
+  },
+  "overrides": {
+    "@crxjs/vite-plugin": {
+      "node-html-parser": "^9.0.23"
+    }
   }
 }

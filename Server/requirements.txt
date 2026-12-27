@@ -1,5 +1,5 @@
 -f https://download.pytorch.org/whl/torch_stable.html
-torch==2.3.0+cpu
+torch==2.13.0+cpu
 scikit-learn
 numpy
 pandas
